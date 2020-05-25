@@ -1,1 +1,0 @@
-[ER diagram](https://drive.google.com/file/d/1kpjdQOy93WQV_fpxfYLo47qIUoR3-sTf/view?usp=sharing)
